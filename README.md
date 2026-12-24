@@ -1,26 +1,35 @@
-# TapMouse · 轻点鼠标
+# TapMouse · Tap to Click for Apple Magic Mouse
 
-把手指轻放在 Magic Mouse 前部再抬起，就能单击。打开触摸板模式后，鼠标可以留在原地，用一根手指滑动来移动指针。
+**让苹果妙控鼠标像 Mac 触控板一样，轻点就能单击。** 不用按下鼠标，轻点两下还能双击。想让鼠标留在原地？开启触摸板模式，用一根手指滑动就能移动光标。
 
-**[下载 TapMouse 2.0 · Apple Silicon](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip)**　|　[版本说明](https://github.com/wrysdufe/TapMouse/releases/tag/v2.0)　|　[反馈问题](https://github.com/wrysdufe/TapMouse/issues)
+Tap to click or double-tap on your Magic Mouse without pressing down. Optional trackpad mode lets you move the cursor with one finger while the mouse stays still.
 
-## 安装
+**[下载 Mac 版 · Download TapMouse 2.0](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip)**　·　[English setup](#english)　·　[版本说明](https://github.com/wrysdufe/TapMouse/releases/tag/v2.0)　·　[反馈问题](https://github.com/wrysdufe/TapMouse/issues)
 
-1. 下载上面的 ZIP，解压后将「轻点鼠标.app」拖入「应用程序」。预编译版要求 Apple Silicon 和 macOS 27.3 或更高版本。仅在 macOS 27.3 和一款 Magic Mouse 上实测。
-2. 打开应用。原版使用本地临时签名，未经 Apple 公证，macOS 可能阻止运行。可先审阅源码并自行编译。
-3. 点击「开启辅助功能权限」，按系统提示操作。跨应用模拟鼠标操作需要广泛的系统控制权限，请确认信任应用后再授权。若状态没有更新，从菜单栏退出并重新打开应用。
-4. 将指针放在「在这里测试单击」上，轻点鼠标表面。关闭窗口后，菜单栏鼠标图标可用于调整设置、暂停或退出。
+Apple Silicon · macOS 27.3+ · 中文界面 · 免费开源 · 无需联网
 
-## 手势
+## 选择适合你的用法
 
-| 操作 | 效果 |
-| --- | --- |
-| 轻点一下或快速轻点两下 | 单击或双击 |
-| 仅一根手指接触并滑动 | 移动指针，抬起停止 |
-| 按住 Option 再滑动 | 滚动页面 |
-| 取消勾选「触摸板模式」 | 恢复单指滚动，保留轻点单击 |
+| 你想怎么用 | 「触摸板模式」 | 移动光标 | 滚动页面 |
+| --- | --- | --- | --- |
+| 只想轻点单击，保留原来的滚动习惯 | 取消勾选 | 移动鼠标 | 单指滑动 |
+| 桌面空间有限，想把鼠标当触摸板 | 勾选 | 单指在鼠标表面滑动 | 按住 ⌥ Option 再滑动 |
 
-**指针不动时**，先抬起其他手指。2.0 检测到第二个触点时会暂停指针移动，即使另一根手指只是搭在鼠标上。滑动时应用会短暂拦截连续滚动，可能影响同时使用的其他滚动设备。
+两种模式都支持轻点单击和双击。把指尖轻触鼠标前部，随即抬起即可。
+
+## 如何开启 Magic Mouse 轻点单击
+
+1. **安装**　[下载 ZIP](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip)，解压后将「轻点鼠标.app」拖入「应用程序」。原版采用临时签名，未经 Apple 公证，macOS 可能阻止运行。也可以审阅源码后自行编译。
+2. **授权**　打开应用，点击「开启辅助功能权限」。跨应用模拟点击和移动指针需要广泛的系统控制权限，请确认信任应用后再授权。如果授权后状态没有更新，从菜单栏退出应用再重新打开。
+3. **测试**　把光标移到「在这里测试单击」按钮上，轻点鼠标前部。看到「单击成功」后，就可以关掉窗口。点击菜单栏的鼠标图标可调整指针速度、切换模式、暂停或退出。
+
+## 常见问题
+
+**滑动时光标不动？** 确认已勾选「触摸板模式」，只让一根手指接触鼠标表面。2.0 检测到第二个触点就会暂停移动，即使另一根手指只是搭在鼠标上。
+
+**网页不能上下滚动？** 按住 Option 再滑动。想一直用单指滚动，取消勾选「触摸板模式」即可。指针移动期间，应用会短暂拦截连续滚动事件，可能影响同时使用的其他滚动设备。
+
+**支持哪些设备？** 预编译版需要 Apple Silicon 和 macOS 27.3 或更高版本。目前只在 macOS 27.3 和一款 Magic Mouse 上实测。反馈兼容性问题时，请附上鼠标型号、macOS 版本和使用的模式。
 
 ## 从源码构建
 
@@ -35,8 +44,19 @@ open outputs/轻点鼠标.app
 
 ## English
 
-[Download v2.0](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip) for Apple Silicon, macOS 27.3 or later. The interface is in Chinese. Extract the ZIP, move the app to Applications and launch it. The build is ad hoc signed and not notarized. Review the source before granting system-wide Accessibility control. Restart the app if the permission status does not refresh.
+**[Download TapMouse 2.0 for Mac](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip)** · Apple Silicon · macOS 27.3 or later · Chinese interface
 
-Tap to click, double tap to double-click, or slide **one finger only** to move the pointer. A second resting finger pauses movement. Hold Option to scroll, or uncheck **触摸板模式** to restore native scrolling while keeping tap-to-click. The private touch API may change across macOS versions.
+TapMouse is a free, open-source macOS menu bar app for Apple Magic Mouse. It works offline and includes no telemetry.
+
+1. Extract the ZIP and move **轻点鼠标.app** to Applications. The app is ad hoc signed and not notarized by Apple. macOS may block it. You can review the source and build locally with `bash work/build.sh` using Xcode Command Line Tools.
+2. Open the app and click **开启辅助功能权限**. Grant system-wide Accessibility control only if you trust the app. Quit and reopen it if the permission status does not refresh.
+3. Hover over **在这里测试单击** and tap the front of the mouse. **单击成功** confirms a click. Close the window and use the mouse icon in the menu bar to reopen settings.
+
+| Goal | Setting |
+| --- | --- |
+| Tap to click and keep normal one-finger scrolling | Uncheck **触摸板模式**. Move the mouse as usual. |
+| Move the cursor without moving the mouse | Check **触摸板模式**. Slide one finger and lift to stop. Hold **Option** to scroll. |
+
+A second resting finger pauses cursor movement in v2.0. Trackpad mode can briefly suppress continuous scrolling from other devices. TapMouse uses a private macOS touch framework. Compatibility may change with macOS updates.
 
 [MIT License](LICENSE) · Independent project, unaffiliated with Apple.
