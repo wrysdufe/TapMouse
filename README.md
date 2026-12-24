@@ -1,8 +1,9 @@
-# TapMouse · Tap to Click for Apple Magic Mouse
+# TapMouse · Magic Mouse 轻点单击与触摸板模式
 
-**让苹果妙控鼠标像 Mac 触控板一样，轻点就能单击。** 不用按下鼠标，轻点两下还能双击。想让鼠标留在原地？开启触摸板模式，用一根手指滑动就能移动光标。
+- **轻点单击（Tap to Click）**　让苹果妙控鼠标像 Mac 触控板一样，轻点一下就能单击，连点两下就能双击，无需按下鼠标。也可以保留原来的单指滚动。
+- **把鼠标当触摸板（Trackpad Mode）**　鼠标留在原地，用一根手指在鼠标表面滑动就能控制光标，抬手即停。桌面空间小也能用。
 
-Tap to click or double-tap on your Magic Mouse without pressing down. Optional trackpad mode lets you move the cursor with one finger while the mouse stays still.
+**Tap to Click & Trackpad Mode for Apple Magic Mouse on macOS.** Tap to click without pressing down, or use your Magic Mouse as a trackpad and slide one finger to move the cursor while the mouse stays still.
 
 **[下载 Mac 版 · Download TapMouse 2.0](https://github.com/wrysdufe/TapMouse/releases/download/v2.0/TapMouse-2.0-arm64.zip)**　·　[English setup](#english)　·　[版本说明](https://github.com/wrysdufe/TapMouse/releases/tag/v2.0)　·　[反馈问题](https://github.com/wrysdufe/TapMouse/issues)
 
